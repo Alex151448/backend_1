@@ -14,7 +14,6 @@ categories = [
 services = [
     {"id": 1, "name": "Женская стрижка", "category_id": 1, "price": 1500},
     {"id": 2, "name": "Мужская стрижка", "category_id": 1, "price": 1000},
-    # ...
 ]
 
 class Category:
